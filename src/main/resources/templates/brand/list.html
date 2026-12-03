@@ -9,7 +9,7 @@
 
     <h2>brand list</h2>
 
-<p th:if="${message}" th:text="${#message}"></p>
+<p th:if="${message}" th:text="${message}"></p>
 
 <a th:href="@{/brands/new}">+ add brand</a>
 
@@ -27,8 +27,8 @@
         <td th:text="${brand.id}"></td>
         <td th:text="${brand.name}"></td>
         <td>
-            <a th:href="@{/brands/{id}/edit(id=${brand.id})">update</a>
-            <a th:href="@{/brand/{id}/delete(id=${brand.id})"
+            <a th:href="@{/brands/{id}/edit(id=${brand.id})}">update</a>
+            <a th:href="@{/brands/{id}/delete(id=${brand.id})}"
                onclick="return confirm('delete brand, are you sure?')">delete</a>
         </td>
     </tr>

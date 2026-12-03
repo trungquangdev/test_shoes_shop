@@ -20,13 +20,13 @@ public class BrandController {
     @GetMapping
     public String list(Model model){
         model.addAttribute("brands", brandService.findAll());
-        return "brands/list";
+        return "brand/list";
     }
 
     @GetMapping("/new")
     public String newForm(Model model){
         model.addAttribute("brand",new Brand());
-        return "brands/form";
+        return "brand/form";
     }
 
     @GetMapping("/{id}/edit")
