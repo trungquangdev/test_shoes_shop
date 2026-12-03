@@ -13,7 +13,7 @@ public class ProductSize {
         private Long id;
 
     @ManyToOne(fetch=FetchType.LAZY)
-    @JoinColumn(name = "procduct_id", nullable=false)
+    @JoinColumn(name = "product_id", nullable=false)
     Product product;
 
     @ManyToOne(fetch=FetchType.LAZY)
